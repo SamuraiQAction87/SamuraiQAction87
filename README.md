@@ -184,6 +184,11 @@ No meu perfil do "[**Medium**](https://medium.com/@atom.freedom)", **desde 09/05
 #
 ## Java com REST Assured - Teste de API:
 ![Java](https://api.devicons.dev.br/icon?icons=Linux%2CIdea%2CJava%2CMaven&size=48&theme=dark&perline=30)
+  <!-- REST-Assured (Shield badge) -->
+  <img src="https://img.shields.io/badge/REST--Assured-green?style=for-the-badge&logo=testinglibrary&logoColor=white" height="40" alt="REST-Assured" style="margin-right: 4px; vertical-align: top; border-radius: 4px;" />
+
+  <!-- JUnit 5 (Shield badge) -->
+  <img src="https://img.shields.io/badge/JUnit%205-25A194?style=for-the-badge&logo=junit5&logoColor=white" height="40" alt="JUnit 5" style="margin-right: 4px; vertical-align: top; border-radius: 4px;" />
 
 <details>
 <summary>               
@@ -218,7 +223,12 @@ No meu perfil do "[**Medium**](https://medium.com/@atom.freedom)", **desde 09/05
 #
 ## Java com REST Assured - Automatizando Teste de API (Projetos):
 ![Java](https://api.devicons.dev.br/icon?icons=Linux%2CIdea%2CJava%2CMaven&size=48&theme=dark&perline=30)
+  <!-- REST-Assured (Shield badge) -->
+  <img src="https://img.shields.io/badge/REST--Assured-green?style=for-the-badge&logo=testinglibrary&logoColor=white" height="40" alt="REST-Assured" style="margin-right: 4px; vertical-align: top; border-radius: 4px;" />
 
+  <!-- JUnit 5 (Shield badge) -->
+  <img src="https://img.shields.io/badge/JUnit%205-25A194?style=for-the-badge&logo=junit5&logoColor=white" height="40" alt="JUnit 5" style="margin-right: 4px; vertical-align: top; border-radius: 4px;" />
+  
 <details>
 <summary>               
  <a>CLIQUE AQUI!!!</a>
