@@ -174,10 +174,12 @@ No meu perfil do "[**Medium**](https://medium.com/@atom.freedom)", **desde 09/05
  <a>CLIQUE AQUI!!!</a>
 </summary>
 <a name="Expandir documento"></a>
+
+- [**Repositório 03:**](https://github.com/SamuraiQAction87/POO) Projetos POO.
  
-- [**Repositório:**](https://github.com/SamuraiQAction87/desenvolvimento-java-postgresql)  Programação em Java integrada ao PostgreSQL por meio de conexão JDBC.
+- [**Repositório 02:**](https://github.com/SamuraiQAction87/desenvolvimento-java-postgresql)  Programação em Java integrada ao PostgreSQL por meio de conexão JDBC.
   
-- [**Repositório:**](https://github.com/Motatom0101/curso-desenvolvimento-java)  Este repositório hospeda e registra minha evolução na linguagem Java e consolidação dos fundamentos da programação.
+- [**Repositório 01:**](https://github.com/Motatom0101/curso-desenvolvimento-java)  Este repositório hospeda e registra minha evolução na linguagem Java e consolidação dos fundamentos da programação.
 </details>
 
 #
